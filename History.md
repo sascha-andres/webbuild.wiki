@@ -1,5 +1,10 @@
 |Version|Author|Description|
 |---|---|---|
+|20161120|S. Andres|BASEDIR respected in the complete script|
+|||Configuration now don in .webbuild/ directory|
+|||OTHER METHODS LIKE ENV VARIABLES ARE NOW DEPRECATED
+|||Ruby sample|
+|||General cleanup|
 |20161117|S. Andres|Calling prebuild.sh and postbuild.sh with `/bin/bash <script>`|
 |||Deactivated ruby builds|
 |20160920|S. Andres|Allow disabling some build tools|
