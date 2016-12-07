@@ -8,6 +8,9 @@ You may want to turn off build tools. To do this you need to create a .webbuild/
 |RUNGRUNT|grunt|!= 1|
 |RUNBOWER|bower|!= 1|
 |RUNCOMPOSER|composer|!= 1|
+|USEYARN|yarn instead of npm|!= 1|
+
+`USEYARN` is disabled by default and not available through an environment variable.
 
 Earlier versions allowed disabling by passing environment variables. Those environment variables are deprecated and will be disabled in the future.
 
