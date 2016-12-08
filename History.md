@@ -1,5 +1,9 @@
 |Version|Author|Description|
 |---|---|---|
+|20161208|S. Andres|Reduced image size|
+|||PHP 7.1 support|
+|||Output of configuration|
+|20161207|S. Andres|YARN support|
 |20161120|S. Andres|BASEDIR respected in the complete script|
 |||Configuration now don in .webbuild/ directory|
 |||OTHER METHODS LIKE ENV VARIABLES ARE NOW DEPRECATED
