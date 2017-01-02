@@ -1,5 +1,7 @@
 |Version|Author|Description|
 |---|---|---|
+|20170102|S. Andres|Disabled autobuild for PHP 5.5|
+|||Always using npm to update npm|
 |20161208|S. Andres|Reduced image size|
 |||PHP 7.1 support|
 |||Output of configuration|
