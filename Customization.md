@@ -9,6 +9,7 @@ You may want to turn off build tools. To do this you need to create a .webbuild/
 |RUNBOWER|bower|!= 1|
 |RUNCOMPOSER|composer|!= 1|
 |USEYARN|yarn instead of npm|!= 1|
+|SHOWPROGRESS|Do not call npm with --no-progress|==1|
 
 `USEYARN` is disabled by default and not available through an environment variable.
 
