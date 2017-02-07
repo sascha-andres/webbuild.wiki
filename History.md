@@ -1,5 +1,6 @@
 |Version|Author|Description|
 |---|---|---|
+|20170207|S. Andres|Updated nvm|
 |20170105|S. Andres|SHOWPROGRESS|
 |20170102|S. Andres|Disabled autobuild for PHP 5.5|
 |||Always using npm to update npm|
