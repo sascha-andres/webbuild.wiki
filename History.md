@@ -1,5 +1,8 @@
 |Version|Description|
 |---|---|
+|20170427|Introducing USENODE variable to disable (0) usage of node|
+||Update nvm|
+||Removed legacy code ( docker hooks )|
 |20170207|Updated nvm|
 |20170105|SHOWPROGRESS|
 |20170102|Disabled autobuild for PHP 5.5|
