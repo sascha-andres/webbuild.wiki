@@ -5,6 +5,7 @@ You may want to turn off build tools. To do this you need to create a .webbuild/
 |Variable|Build tool|Value to turn off|
 |---|---|---|
 |RUNULP|gulp|!= 1|
+|USENODE|node|!= 1|
 |RUNGRUNT|grunt|!= 1|
 |RUNBOWER|bower|!= 1|
 |RUNCOMPOSER|composer|!= 1|
@@ -28,10 +29,13 @@ Doing this will speed up the build process.
 
 ## ONBUILD
 
-There are two ONBUILD trigger. They copy `prebuild.sh` respectively `postbuild.sh` into the newly image. Therefore the following Dockerfile will allow you add standard customizations according to your needs:
+Disabled sind 20170427
 
-    FROM briefbote/webbuild:latest
-    MAINTAINER Test <donotreply@test.de>
+## Pre and Post build scripts
+
+Add a postbuild.sh to .webbuild to use a post-build script
+
+Add a prebuild.sh to .webbuild to enable a pre-build script
 
 ## BASE directory
 
