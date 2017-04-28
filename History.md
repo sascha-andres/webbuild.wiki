@@ -1,5 +1,11 @@
 |Version|Description|
 |---|---|
+|20170428|Removed php55 specific code|
+||prebuild.sh runs first|
+||Cleaned Dockerfile|
+||Removed copy handling|
+||Not using $BASE/.nvmrc anymore as fallback|
+||Allow setting user rights through env variable FILE_OWNER|
 |20170427|Introducing USENODE variable to disable (0) usage of node|
 ||Update nvm|
 ||Removed legacy code ( docker hooks )|
