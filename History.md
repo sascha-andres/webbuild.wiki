@@ -1,5 +1,7 @@
 |Version|Description|
 |---|---|
+|20170505|Always using npm to install gulp, etc|
+||Marking custom.sh as deprecated|
 |20170428|Removed php55 specific code|
 ||prebuild.sh runs first|
 ||Cleaned Dockerfile|
