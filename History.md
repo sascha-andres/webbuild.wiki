@@ -1,5 +1,7 @@
 |Version|Description|
 |---|---|
+|20170509|Defaulting to Node.js 6LTS|
+||Looking for configuration in /src/.webuild even after update of BASE directory|
 |20170505|Always using npm to install gulp, etc|
 ||Marking custom.sh as deprecated|
 |20170428|Removed php55 specific code|
