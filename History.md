@@ -1,5 +1,7 @@
 |Version|Description|
 |---|---|
+|TBD|Task support (https://github.com/go-task/task)|
+||nvm 0.33.2|
 |20170509|Defaulting to Node.js 6LTS|
 ||Looking for configuration in /src/.webuild even after update of BASE directory|
 |20170505|Always using npm to install gulp, etc|
